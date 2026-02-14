@@ -1,0 +1,28 @@
+.nav-link {
+    position: relative;
+    color: white !important;
+    font-weight: 500;
+}
+
+.custom-navbar {
+    background: linear-gradient(to right, #e56443, #feb47b);
+}
+
+.nav-link:hover {
+    color: #23221f !important;
+}
+
+.nav-link.active {
+    color: #23221f !important;
+    font-weight: bold;
+}
+
+.nav-link.active::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 100%;
+    height: 2px;
+    background-color: #23221f;
+}

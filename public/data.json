@@ -1,0 +1,55 @@
+{
+    "restaurants": [
+        {
+            "id": 1,
+            "name": "Pizza Hub",
+            "rating": 4.5,
+            "deliveryTime": "30 mins",
+            "image": "/images/pizza.jpg"
+        },
+        {
+            "id": 2,
+            "name": "Burger Point",
+            "rating": 4.2,
+            "deliveryTime": "25 mins",
+            "image": "/images/burger.webp"
+        },
+        {
+            "id": 3,
+            "name": "Biryani Palace",
+            "rating": 4.6,
+            "deliveryTime": "35 mins",
+            "image": "/images/biryani.jpg"
+        }
+    ],
+    "foods": [
+        {
+            "id": 1,
+            "restaurantId": 1,
+            "name": "Margherita",
+            "price": 199,
+            "image": "/images/margherita.webp"
+        },
+        {
+            "id": 2,
+            "restaurantId": 1,
+            "name": "Farmhouse",
+            "price": 249,
+            "image": "/images/farmhouse.jpg"
+        },
+        {
+            "id": 3,
+            "restaurantId": 2,
+            "name": "Cheese Burger",
+            "price": 149,
+            "image": "/images/cheeseburger.jpg"
+        },
+        {
+            "id": 4,
+            "restaurantId": 3,
+            "name": "Chicken Biryani",
+            "price": 249,
+            "image": "/images/chickenbiryani.avif"
+        }
+    ]
+}
